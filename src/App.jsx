@@ -1,5 +1,11 @@
+import { MantineProvider } from "@mantine/core";
 import "./App.css";
+import { FormSignin } from "./formSignin";
 
 export function App() {
-  return <div>Формы: задание#1.</div>;
+  return (
+    <MantineProvider>
+      <FormSignin />
+    </MantineProvider>
+  );
 }
