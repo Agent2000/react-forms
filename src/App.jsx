@@ -11,7 +11,7 @@ export function App() {
   return (
     <MantineProvider>
       <Signin onSubmit={onSubmit} />
-      <Signup onSubmit={onSubmit}></Signup>
+      <Signup onSubmit={onSubmit} />
     </MantineProvider>
   );
 }
