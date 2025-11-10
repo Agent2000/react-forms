@@ -1,15 +1,17 @@
 import { MantineProvider } from "@mantine/core";
 import "@mantine/core/styles.css";
 import "./App.css";
-import { FormSignin } from "./sgnin";
+import { Signin } from "./signin";
+import { Signup } from "./signup";
 
 export function App() {
-  const onSubmit = (inputs) => {
-    console.log(inputs);
+  const onSubmit = (values) => {
+    console.log(values);
   };
   return (
     <MantineProvider>
       <Signin onSubmit={onSubmit} />
+      <Signup onSubmit={onSubmit}></Signup>
     </MantineProvider>
   );
 }
