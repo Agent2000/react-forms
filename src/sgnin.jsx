@@ -3,7 +3,7 @@ import { Input } from "./input";
 import { IconMoodSmileBeam } from "@tabler/icons-react";
 import { Button } from "@mantine/core";
 
-export function FormSignin(props) {
+export function Signin(props) {
   const { onSubmit = () => {} } = props;
   const iconNickName = <IconMoodSmileBeam size={16} />;
 
