@@ -1,8 +1,8 @@
 import { TextInput } from "@mantine/core";
-import { At } from "tabler-icons-react";
+import { IconAt } from "@tabler/icons-react";
 
 export function Input(props) {
-  let icon;
+  let iconNickName;
 
   const {
     placeholder,
@@ -14,15 +14,19 @@ export function Input(props) {
     withAsterisk,
     error,
     iconLeft,
+    type,
+    name,
   } = props;
 
-  if (label === "NickName") {
-    icon = <At size={16} />;
+  if (name === "nickName") {
+    iconNickName = <IconAt size={16} />;
   }
   return (
     <TextInput
+      type={type}
+      name={name}
       leftSectionPointerEvents="none"
-      leftSection={iconLeft ? iconLeft : icon}
+      leftSection={iconLeft ? iconLeft : iconNickName}
       variant={variant}
       size={size}
       radius={radius}

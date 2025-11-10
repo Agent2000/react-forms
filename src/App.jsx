@@ -4,9 +4,12 @@ import "./App.css";
 import { FormSignin } from "./formSignin";
 
 export function App() {
+  const onSubmit = (inputs) => {
+    console.log(inputs);
+  };
   return (
     <MantineProvider>
-      <FormSignin />
+      <FormSignin onSubmit={onSubmit} />
     </MantineProvider>
   );
 }
