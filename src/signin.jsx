@@ -1,11 +1,9 @@
 import { useRef } from "react";
 import { Input } from "./input";
-import { IconMoodSmileBeam } from "@tabler/icons-react";
 import { Button } from "@mantine/core";
 
 export function Signin(props) {
   const { onSubmit = () => {} } = props;
-  const iconNickName = <IconMoodSmileBeam size={16} />;
 
   const inputs = useRef({
     email: "",
@@ -53,12 +51,12 @@ export function Signin(props) {
       <Input
         name="password"
         type="password"
-        label={"password"}
+        label={"Пароль"}
         placeholder={"password"}
         radius={"md"}
         withAsterisk
       />
-      <Button type={"submit"}>Войти</Button>
+      <Button type="submit">Войти</Button>
     </form>
   );
 }
