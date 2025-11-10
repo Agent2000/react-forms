@@ -9,7 +9,7 @@ export function FormSignin(props) {
 
   const inputs = useRef({
     email: "",
-    passwords: "",
+    password: "",
   });
 
   const formRef = useRef(null);
